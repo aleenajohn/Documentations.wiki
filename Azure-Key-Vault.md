@@ -29,7 +29,7 @@ Portal > Your Key Vault > Access Policies > Add New > Select Principal:
 
 (Image link)
 
-Let's say you have a server where you intend to access the key from. You can use the server's hostname as the key description. If this server is compromised, you can revoke the access to AKV by simply deleting this key. That's neat!!!
+Let's say you have a server where you intend to access the key from. You can use the server's hostname as the key description. If this server is compromised, you can revoke the access to AKV by simply deleting this key.
 
 (Image link)
 
