@@ -33,3 +33,7 @@ Let's say you have a server where you intend to access the key from. You can use
 
 (Image link)
 
+
+
+
+Refer the link  : [azure key vault](https://www.attosol.com/azure-key-vault-an-introduction-with-step-by-step-directions/)
